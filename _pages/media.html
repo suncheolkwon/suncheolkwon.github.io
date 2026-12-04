@@ -1,0 +1,28 @@
+---
+layout: archive
+title: "Media"
+permalink: /media/
+author_profile: true
+---
+
+<p>Selected news and documentary coverage of rehabilitation robotics, wearable robots, and human motion research.</p>
+
+<div class="media-grid">
+  {% for item in site.data.media %}
+    <article class="media-card{% if item.featured %} media-card--featured{% endif %}">
+      <div class="media-card__video">
+        <iframe class="fitvidsignore" src="https://www.youtube-nocookie.com/embed/{{ item.youtube_id }}" title="{{ item.outlet | escape }}: {{ item.title | escape }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+      </div>
+      <div class="media-card__body">
+        <p class="media-card__meta"><span lang="ko">{{ item.outlet | escape }}</span> · <time datetime="{{ item.date }}">{{ item.date | date: "%Y.%m.%d" }}</time></p>
+        <h2 class="media-card__title" lang="ko">{{ item.title | escape }}</h2>
+        {% if item.description %}<p class="media-card__description" lang="ko">{{ item.description | escape }}</p>{% endif %}
+        <p class="media-card__links">
+          <a href="https://www.youtube.com/watch?v={{ item.youtube_id }}">Watch on YouTube</a>
+          {% if item.source_url %} · <a href="{{ item.source_url | escape }}">Original report</a>{% endif %}
+          {% if item.related_url %}<br><a href="{{ item.related_url | escape }}" lang="ko">{{ item.related_label | escape }}</a>{% endif %}
+        </p>
+      </div>
+    </article>
+  {% endfor %}
+</div>

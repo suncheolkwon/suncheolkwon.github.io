@@ -18,15 +18,13 @@
   }
 
   @include breakpoint($large) {
-    $profile-width: 30%;
     float: left;
-    width: $profile-width;
+    width: var(--profile-column);
     position: sticky;
-    top: $masthead-height;
-    max-height: calc(100vh - #{$masthead-height});
+    top: calc(var(--masthead-height) + 1rem);
+    max-height: calc(100vh - var(--masthead-height) - 2rem);
     overflow-y: auto;
-    // The navigation script adds masthead padding inline for fixed sidebars.
-    padding-top: 0 !important;
+    padding-top: 0;
 
     .author-profile {
       max-width: 18rem;
@@ -38,8 +36,8 @@
 
     + .page,
     + .archive {
-      width: 100% - $profile-width;
-      padding-left: 2rem;
+      width: calc(100% - var(--profile-column));
+      padding-left: var(--column-gap);
       padding-right: 0;
     }
 

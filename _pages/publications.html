@@ -1,10 +1,18 @@
 ---
 layout: archive
+title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
 
-<h2 class="pub-section-title">International Journal Articles</h2>
+<nav class="publication-nav" aria-label="Publication sections">
+  {% assign publication_navigation = site.data.navigation.main | where: "url", "/publications/" | first %}
+  {% for section in publication_navigation.children %}
+    <a href="#{{ section.url | split: '#' | last }}">{{ section.title }}</a>
+  {% endfor %}
+</nav>
+
+<h2 id="international-journals" class="pub-section-title" tabindex="-1">International Journal Articles</h2>
 
 {% assign manuscripts = site.publications | where: "category", "manuscripts" %}
 {% assign submitted = "" | split: "," %}
@@ -24,15 +32,7 @@ author_profile: true
   {% include publication-clean.html pub=pub index=reverse_index prefix="J" %}
 {% endfor %}
 
-{% if submitted.size > 0 %}
-  <h2 class="pub-section-title">Submitted Manuscripts</h2>
-  {% assign submitted = submitted | sort: "title" %}
-  {% for pub in submitted %}
-    {% include publication-clean.html pub=pub index=forloop.index prefix="S" %}
-  {% endfor %}
-{% endif %}
-
-<h2 class="pub-section-title">International Conference Proceedings</h2>
+<h2 id="international-conferences" class="pub-section-title" tabindex="-1">International Conference Proceedings</h2>
 
 {% assign conf_pubs = site.publications | where: "category", "conferences" | sort: "date" | reverse %}
 {% assign conf_count = conf_pubs | size %}
@@ -41,3 +41,11 @@ author_profile: true
   {% assign reverse_index = conf_count | minus: forloop.index | plus: 1 %}
   {% include publication-clean.html pub=pub index=reverse_index prefix="C" %}
 {% endfor %}
+
+{% if submitted.size > 0 %}
+  <h2 id="submitted-manuscripts" class="pub-section-title" tabindex="-1">Submitted Manuscripts</h2>
+  {% assign submitted = submitted | sort: "title" %}
+  {% for pub in submitted %}
+    {% include publication-clean.html pub=pub index=forloop.index prefix="S" %}
+  {% endfor %}
+{% endif %}
