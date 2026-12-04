@@ -10,10 +10,10 @@
   {% if patent.title_ko %}<div lang="ko">{{ patent.title_ko | escape }}</div>{% endif %}
 
   <div style="font-size: 0.94em; line-height: 1.30;">
-    {{ patent.country }} {{ patent.number }}{% if patent.date %}, granted {{ patent.date | date: "%b. %-d, %Y" }}{% endif %}.
+    {% if patent.source_url %}<a href="{{ patent.source_url | escape }}">{{ patent.country }} {{ patent.number }}</a>{% else %}{{ patent.country }} {{ patent.number }}{% endif %}{% if patent.date %}, granted {{ patent.date | date: "%b. %-d, %Y" }}{% endif %}.
   </div>
 
-  <div style="font-size: 0.94em; line-height: 1.30; color: #555;">
+  <div style="font-size: 0.94em; line-height: 1.30; color: var(--text-muted);">
     {% if patent.role == "lead" %}
       Inventors: Suncheol Kwon et al. · Lead inventor
     {% elsif patent.role == "two" %}

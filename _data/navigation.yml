@@ -7,12 +7,22 @@
 main:
   - title: "Publications"
     url: /publications/
+    children:
+      - title: "International Journals"
+        url: /publications/#international-journals
+      - title: "International Conferences"
+        url: /publications/#international-conferences
+      - title: "Submitted Manuscripts"
+        url: /publications/#submitted-manuscripts
     
   - title: "Patents"
     url: /patents/
   
   - title: "Portfolio"
     url: /portfolio/
+
+  - title: "Media"
+    url: /media/
             
   - title: "CV"
     url: /cv/

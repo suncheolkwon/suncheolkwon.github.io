@@ -6,7 +6,7 @@ permalink: /publication/2026ur-swkim-ssin.md
 excerpt: ""
 date: 2026-07-15
 venue: "2026 23rd International Conference on Ubiquitous Robots (UR)"
-doi: ""
+doi: "10.1109/UR69537.2026.11626810"
 citation: "Siwoo Kim, Wonseok Shin, Bummo Ahn, Suncheol Kwon"
 corresponding: true
 badges: ""
