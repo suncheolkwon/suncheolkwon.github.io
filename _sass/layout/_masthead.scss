@@ -2,7 +2,7 @@
 :root {
   --profile-column: 30%;
   --column-gap: 2rem;
-  --masthead-height: 76px;
+  --masthead-height: 64px;
   --surface-subtle: #f1f5f7;
   --text-muted: #5c6670;
 }
@@ -21,7 +21,7 @@ html[data-theme="dark"] {
 
   &__inner-wrap {
     @include container;
-    padding: 0.6rem 1rem;
+    padding: 0.5rem 1rem;
     font-family: $sans-serif;
 
     @include breakpoint($x-large) {
@@ -57,18 +57,15 @@ html[data-theme="dark"] {
   }
 
   &__brand {
+    display: flex;
+    align-items: center;
     width: fit-content;
+    min-height: 44px;
+    padding-block: 0.35rem;
+    border-bottom: 2px solid transparent;
     font-size: 1rem;
-    font-weight: 700;
-    line-height: 1.3;
-  }
-
-  &__subtitle {
-    display: block;
-    margin-top: 0.15rem;
-    color: var(--text-muted);
-    font-size: 0.65rem;
-    font-weight: 400;
+    font-weight: 600;
+    line-height: 1.5;
   }
 
   &__toggle {
@@ -78,7 +75,7 @@ html[data-theme="dark"] {
     min-height: 44px;
     padding: 0.4rem;
     font: inherit;
-    font-size: 0.85rem;
+    font-size: 1rem;
   }
 
   &__links, &__submenu {
@@ -100,10 +97,16 @@ html[data-theme="dark"] {
     align-items: center;
     position: relative;
     margin: 0;
-    font-size: 0.85rem;
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 1.5;
+    white-space: nowrap;
 
     > a {
-      padding-block: 0.65rem;
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding-block: 0.35rem;
       border-bottom: 2px solid transparent;
     }
 
@@ -165,6 +168,11 @@ html[data-theme="dark"] {
 
   @include breakpoint($large) {
     grid-template-columns: var(--profile-column) minmax(0, 1fr);
+
+    &__brand {
+      justify-self: center;
+      text-align: center;
+    }
 
     &__links {
       grid-column: 2;
