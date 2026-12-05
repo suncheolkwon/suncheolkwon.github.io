@@ -1,0 +1,37 @@
+# One representative article per distinct story; see _tools/content-audit/media-news.md.
+
+- title: "'재활로봇' 시장 진입 활성화 모색"
+  outlet: "의학신문"
+  date: "2020-12-07"
+  source_url: "https://www.bosa.co.kr/news/articleView.html?idxno=2139536"
+  description: "2020 재활로봇 학술토론회와 의료재활로봇의 병원·재활시설 보급 및 실증 계획을 다룬 기사입니다."
+
+- title: "국립재활원, 2020년도 재활로봇실증지원사업 추진 현황 공개"
+  outlet: "로봇신문"
+  date: "2020-10-24"
+  source_url: "https://www.irobotnews.com/news/articleView.html?idxno=22695"
+  description: "의료재활로봇의 도입·활용을 지원하는 실증사업과 활용기관의 협력 사례를 소개합니다."
+
+- title: "재활로봇 개발∙보급에 머리 맞대다"
+  outlet: "브라보마이라이프"
+  date: "2019-12-12"
+  source_url: "https://bravo.etoday.co.kr/view/atc_view/10117"
+  description: "2019 재활로봇 심포지엄에서 발표한 표면근전도 기반 상지재활로봇 보조력 제어 연구를 소개합니다."
+
+- title: "[미리 체험하는 의료로봇]⑧불편한 어깨와 손 동작 돕는 재활로봇"
+  outlet: "동아사이언스"
+  date: "2019-05-22"
+  source_url: "https://www.dongascience.com/ko/news/28856"
+  description: "어깨와 손의 재활을 돕는 로봇과 실제 활용 방법을 설명한 현장 기사입니다."
+
+- title: "로봇 적용…인간 삶의 ‘질’ 향상+노동력 확보"
+  outlet: "산업일보"
+  date: "2018-12-17"
+  source_url: "https://kidd.co.kr/news/206254"
+  description: "KIRIA TECH DAY에서 의료재활로봇의 안전성과 임상 활용 이력, 시장 진입 과제를 설명한 기사입니다."
+
+- title: "미래 유망산업 '의료재활로봇'..방향은 통합 인터페이스 구축"
+  outlet: "메디파나뉴스"
+  date: "2018-11-29"
+  source_url: "https://www.medipana.com/news/articleView.html?idxno=229370"
+  description: "의료재활로봇산업 활성화 심포지엄에서 보급사업의 임상 활용 성과와 발전 방향을 다룬 기사입니다."

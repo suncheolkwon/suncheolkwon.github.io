@@ -24,14 +24,14 @@ The ICNR 2020 proceedings chapters were first published online in October 2021 a
 
 ## Remaining records without a verified DOI
 
-1. `2009iccas-skwon-upperlimb.md` — “Real-time motion intention estimation based using surface electromyography for collision avoidance.” Exact title searches and Crossref queries did not find a registered DOI. KAIST's official citation and BibTeX omit a DOI. The IEEE article number is 5333822, but the direct IEEE page was not accessible during this check. This establishes that the DOI was not verified, not that a DOI can never exist. An official KAIST publication record link is supplied instead.
+1. `2009iccas-skwon-upperlimb.md` — “Real-time motion intention estimation based using surface electromyography for collision avoidance.” Exact title searches and Crossref queries did not find a registered DOI. KAIST's official citation and BibTeX omit a DOI. The IEEE article number is 5333822, but the direct IEEE page was not accessible during this check. This establishes that the DOI was not verified, not that a DOI can never exist. On 2026-12-05, the user supplied https://ieeexplore.ieee.org/document/5333822; the article number matches KAIST's record. This IEEE URL now replaces the KAIST link.
 2. `2026icnr-skwon-emgclassification.md` — “Real-Time Upper-Limb Action Classification Using Multimodal sEMG–IMU Signals.” Exact title, shortened title, and Crossref title searches did not find an exact publication/DOI match. The local record has no author list to strengthen disambiguation. Keep blank rather than assign a DOI from a similar EMG paper.
 3. `2026ijms-backlashmodeling.md` — “Design-Oriented Analytical Backlash Modeling of Involute 3K Compound Planetary Gearboxes for Robotic Actuators.” Marked Submitted locally. Title and Crossref searches did not find the paper. The 2026 AIM gearbox paper is a separate work and its DOI must not be reused.
 4. `2026tnsre-airknee.md` — “Minimalistic Unilateral Knee Exoskeleton With Low Passive Impedance: Design, Characterization, and Human Walking Evaluation.” Marked Submitted locally. Title and Crossref searches did not find the paper. The 2025 Airknee UR paper is a separate work and its DOI must not be reused.
 
 ## Rendering cause / recommended handling
 
-`publication-clean.html` displays DOI only when `doi`, `DOI`, or an HTTPS `doi.org` `paperurl` is present. Thus the missing buttons came from missing metadata, not hidden styling. The 2013 DOI was visible but malformed. A “Publication record” fallback was added when DOI is absent and `paperurl` is present, so the 2009 record has a useful verified link.
+`publication-clean.html` displays DOI only when `doi`, `DOI`, or an HTTPS `doi.org` `paperurl` is present. Thus the missing buttons came from missing metadata, not hidden styling. The 2013 DOI was visible but malformed. On 2026-12-05, the generic “Publication record” fallback was removed at the user's request. C5 now has `paperurl_label: "IEEE"` and an IEEE button with the same styling as a DOI button. Its DOI field remains blank.
 
 ## Checks
 
