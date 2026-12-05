@@ -7,6 +7,8 @@ excerpt: ""
 date: 2012-06-24
 venue: "2012 4th IEEE RAS & EMBS International Conference on Biomedical Robotics and Biomechatronics (BioRob)"
 doi: "10.1109/BioRob.2012.6290717"
+paperurl: "https://ieeexplore.ieee.org/document/6290717/"
+paperurl_label: "IEEE"
 citation: "Suncheol Kwon, Yunjoo Kim, Dongju Lee, and Jung Kim"
 pages: "1004-1009"
 badges:

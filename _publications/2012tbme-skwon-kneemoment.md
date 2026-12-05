@@ -7,6 +7,8 @@ excerpt: ""
 date: 2012-05-01
 venue: "IEEE Transactions on Biomedical Engineering"
 doi: "10.1109/TBME.2012.2187651"
+paperurl: "https://ieeexplore.ieee.org/document/6166865/"
+paperurl_label: "IEEE"
 citation: "Suncheol Kwon, Hyung-Soon Park, Christopher J. Stanley, Jung Kim, Jonghyun Kim, and Diane L. Damiano"
 corresponding: false
 volume: "59"

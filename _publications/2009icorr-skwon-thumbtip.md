@@ -7,6 +7,8 @@ excerpt: ""
 date: 2009-06-23
 venue: "2009 IEEE International Conference on Rehabilitation Robotics"
 doi: "10.1109/ICORR.2009.5209518"
+paperurl: "https://ieeexplore.ieee.org/document/5209518/"
+paperurl_label: "IEEE"
 citation: "Won-Il Park, Sun-Cheol Kwon, Hae-Dong Lee, and Jung Kim"
 pages: "305-310"
 

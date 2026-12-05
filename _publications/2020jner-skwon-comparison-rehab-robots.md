@@ -7,6 +7,8 @@ excerpt: ""
 date: 2020-10-19
 venue: "Journal of NeuroEngineering and Rehabilitation"
 doi: "10.1186/s12984-020-00763-6"
+paperurl: "https://link.springer.com/article/10.1186/s12984-020-00763-6"
+paperurl_label: "Publisher"
 citation: "Jin Ho Park, Gyulee Park, Ha Yeon Kim, Ji-Yeong Lee, Yeajin Ham, Donghwan Hwang, Suncheol Kwon, and Joon-Ho Shin"
 volume: "17"
 article_number: "137"

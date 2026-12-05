@@ -7,6 +7,8 @@ excerpt: ""
 date: 2014-04-01
 venue: "IEEE Transactions on Biomedical Engineering"
 doi: "10.1109/TBME.2013.2295381"
+paperurl: "https://ieeexplore.ieee.org/document/6687221/"
+paperurl_label: "IEEE"
 citation: "Suncheol Kwon, Yunjoo Kim, and Jung Kim"
 volume: "61"
 number: "4"

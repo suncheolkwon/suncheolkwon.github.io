@@ -9,6 +9,8 @@ venue: "IEEE/ASME Transactions on Mechatronics"
 volume: ""
 pages: ""
 doi: "10.1109/TMECH.2026.3681318"
+paperurl: "https://ieeexplore.ieee.org/document/11494333/"
+paperurl_label: "IEEE"
 citation: "Sohyun Moon, Yeji Hwang, Suncheol Kwon, Jonghyun Kim"
 corresponding: false
 badges:
