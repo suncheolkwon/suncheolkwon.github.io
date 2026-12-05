@@ -91,7 +91,8 @@
   html { scroll-behavior: smooth; }
 }
 
-.publication-nav {
+.publication-nav,
+.media-nav {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
@@ -167,6 +168,13 @@
 
   &__links { margin: 0; font-size: 0.75rem; }
 
+  &__timestamp {
+    margin: 0 0 0.65rem;
+    color: var(--global-text-color);
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
   &__video {
     aspect-ratio: 16 / 9;
     background: #111;
@@ -176,6 +184,29 @@
       width: 100%;
       height: 100%;
       border: 0;
+    }
+  }
+}
+
+.media-news {
+  margin-top: 2.5rem;
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__item {
+    padding: 1.15rem 0;
+    border-bottom: 1px solid var(--global-border-color);
+
+    .media-card__description { margin-bottom: 0; }
+
+    .media-card__title a {
+      color: inherit;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
     }
   }
 }

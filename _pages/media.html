@@ -7,22 +7,52 @@ author_profile: true
 
 <p>Selected news and documentary coverage of rehabilitation robotics, wearable robots, and human motion research.</p>
 
+<nav class="media-nav" aria-label="Media sections">
+  <a href="#video-coverage">Video coverage</a>
+  <a href="#news-interviews">News &amp; interviews</a>
+</nav>
+
+<section aria-labelledby="video-coverage">
+<h2 id="video-coverage">Video coverage</h2>
 <div class="media-grid">
   {% for item in site.data.media %}
     <article class="media-card{% if item.featured %} media-card--featured{% endif %}">
+      {% if item.youtube_id or item.embed_url %}
       <div class="media-card__video">
+        {% if item.youtube_id %}
         <iframe class="fitvidsignore" src="https://www.youtube-nocookie.com/embed/{{ item.youtube_id }}" title="{{ item.outlet | escape }}: {{ item.title | escape }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        {% else %}
+        <iframe class="fitvidsignore" src="{{ item.embed_url | escape }}" title="{{ item.outlet | escape }}: {{ item.title | escape }}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+        {% endif %}
       </div>
+      {% endif %}
       <div class="media-card__body">
         <p class="media-card__meta"><span lang="ko">{{ item.outlet | escape }}</span> · <time datetime="{{ item.date }}">{{ item.date | date: "%Y.%m.%d" }}</time></p>
-        <h2 class="media-card__title" lang="ko">{{ item.title | escape }}</h2>
+        <h3 class="media-card__title" lang="ko">{{ item.title | escape }}</h3>
+        {% if item.timestamp_note %}<p class="media-card__timestamp" lang="ko">{{ item.timestamp_note | escape }}</p>{% endif %}
         {% if item.description %}<p class="media-card__description" lang="ko">{{ item.description | escape }}</p>{% endif %}
         <p class="media-card__links">
-          <a href="https://www.youtube.com/watch?v={{ item.youtube_id }}">Watch on YouTube</a>
-          {% if item.source_url %} · <a href="{{ item.source_url | escape }}">Original report</a>{% endif %}
+          {% if item.youtube_id %}<a href="https://www.youtube.com/watch?v={{ item.youtube_id }}">Watch on YouTube</a>{% endif %}
+          {% if item.source_url %}{% if item.youtube_id %} · {% endif %}<a href="{{ item.source_url | escape }}">{% if item.embed_url %}Watch on KTV{% else %}Original report{% endif %}</a>{% endif %}
           {% if item.related_url %}<br><a href="{{ item.related_url | escape }}" lang="ko">{{ item.related_label | escape }}</a>{% endif %}
         </p>
       </div>
     </article>
   {% endfor %}
 </div>
+</section>
+
+<section class="media-news" aria-labelledby="news-interviews">
+  <h2 id="news-interviews">News &amp; interviews</h2>
+  <ul class="media-news__list">
+    {% for item in site.data.media_news %}
+    <li>
+      <article class="media-news__item">
+        <p class="media-card__meta"><span lang="ko">{{ item.outlet | escape }}</span> · <time datetime="{{ item.date }}">{{ item.date | date: "%Y.%m.%d" }}</time></p>
+        <h3 class="media-card__title" lang="ko"><a href="{{ item.source_url | escape }}">{{ item.title | escape }}</a></h3>
+        {% if item.description %}<p class="media-card__description" lang="ko">{{ item.description | escape }}</p>{% endif %}
+      </article>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
