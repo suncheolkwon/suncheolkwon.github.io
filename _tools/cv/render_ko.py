@@ -142,7 +142,8 @@ def profile_section(doc, data):
             when = period(row["date"])
             if row.get("period_label"):
                 when += " 재직"
-            dated(doc, when, row["details"]["ko"].replace(" · ", " ") + " " + row["title"]["ko"])
+            dated(doc, when, row["details"]["ko"].replace(" · ", " ") + " " + row["title"]["ko"],
+                  lines=[v["ko"] for v in row.get("duties", [])])
 
     doc.add_paragraph("개인 정보", "KO Subheading")
     for label, url, display in [
