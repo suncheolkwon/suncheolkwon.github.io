@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Suncheol Kwon is a Principal Researcher at the **Korea Institute of Industrial Technology (KITECH)** and an Associate Professor at the **University of Science and Technology (UST)**.
+Suncheol Kwon is a Principal Researcher at the **Korea Institute of Industrial Technology (KITECH)** and an Associate Professor in **Advanced Robotics** at the **University of Science and Technology (UST)**.
 
 His research focuses on **biomechatronics**, **wearable robotic systems**, **biosignal-driven human–robot interaction**, and **biomechanical analysis of human motion**. His work aims to develop robotic technologies that enhance human mobility and enable intuitive cooperation between humans and intelligent machines.
 

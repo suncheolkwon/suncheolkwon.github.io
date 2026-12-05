@@ -14,9 +14,6 @@ research_interests:
   ko: 재활 및 보조 로봇 기술
 positions:
 - date: 2022.09–
-  period_label:
-    en: KITECH tenure
-    ko: KITECH 재직
   title:
     en: Principal Researcher
     ko: 수석연구원(보)
@@ -30,8 +27,15 @@ positions:
     en: Associate Professor
     ko: 부교수
   details:
-    en: University of Science and Technology (UST), Republic of Korea
-    ko: 과학기술연합대학원대학교(UST)
+    en: 'Advanced Robotics
+
+      University of Science and Technology (UST), Republic of Korea'
+    ko: 과학기술연합대학원대학교(UST) · Advanced Robotics
+  duties:
+  - en: 'Advanced Robotics: January 2026–Present'
+    ko: 'Advanced Robotics: 2026.01–현재'
+  - en: 'Robotics: September 2024–December 2025'
+    ko: 'Robotics: 2024.09–2025.12'
 - date: 2017.01–2022.09
   title:
     en: Senior Research Officer
