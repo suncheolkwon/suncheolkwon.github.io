@@ -6,6 +6,8 @@ permalink: /publication/2018icnr-skwon-proprioception
 excerpt: ""
 date: 2018-10-16
 doi: "10.1007/978-3-030-01845-0_109"
+paperurl: "https://link.springer.com/chapter/10.1007/978-3-030-01845-0_109"
+paperurl_label: "Publisher"
 venue: "International Conference on NeuroRehabilitation (ICNR)"
 citation: "Suncheol Kwon and Won-Kyung Song"
 pages: "542-545"

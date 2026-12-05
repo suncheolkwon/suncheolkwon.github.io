@@ -7,6 +7,8 @@ excerpt: ""
 date: 2021-01-01
 venue: "Sensors"
 doi: "10.3390/s21217055"
+paperurl: "https://www.mdpi.com/1424-8220/21/21/7055"
+paperurl_label: "Publisher"
 citation: "Donghwan Hwang, Joon-Ho Shin, and Suncheol Kwon"
 volume: "21"
 number: "21"

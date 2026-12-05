@@ -7,6 +7,8 @@ excerpt: ""
 date: 2013-10-20
 venue: "2013 13th International Conference on Control, Automation and Systems (ICCAS)"
 doi: "10.1109/ICCAS.2013.6703889"
+paperurl: "https://ieeexplore.ieee.org/document/6703889/"
+paperurl_label: "IEEE"
 citation: "Suncheol Kwon, Youngjin Na, Yunjoo Kim, and Jung Kim"
 pages: "185-190"
 badges:

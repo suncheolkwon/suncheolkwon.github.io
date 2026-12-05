@@ -7,6 +7,8 @@ excerpt: ""
 date: 2019-03-01
 venue: "2019 14th ACM/IEEE International Conference on Human-Robot Interaction (HRI)"
 doi: "10.1109/HRI.2019.8673136"
+paperurl: "https://ieeexplore.ieee.org/document/8673136/"
+paperurl_label: "IEEE"
 citation: "Sungyong Lee and Suncheol Kwon"
 corresponding: true
 ---

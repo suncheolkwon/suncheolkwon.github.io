@@ -7,6 +7,8 @@ excerpt: ""
 date: 2020-03-01
 venue: "Technology and Health Care"
 doi: "10.3233/THC-191595"
+paperurl: "https://journals.sagepub.com/doi/full/10.3233/THC-191595"
+paperurl_label: "Publisher"
 citation: "Seunghyeon Pyo, Kihun Cho, Suncheol Kwon, Donggeon Lee, Sunhae Song, and Gyuchang Lee"
 volume: "28"
 number: "2"

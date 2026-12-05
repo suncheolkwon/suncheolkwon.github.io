@@ -7,6 +7,8 @@ excerpt: ""
 date: 2024-07-15
 venue: "2024 IEEE International Conference on Advanced Intelligent Mechatronics (AIM)"
 doi: "10.1109/AIM55361.2024.10637046"
+paperurl: "https://ieeexplore.ieee.org/document/10637046/"
+paperurl_label: "IEEE"
 citation: "Wonseok Shin, Bummo Ahn, and Suncheol Kwon"
 corresponding: true
 badges: ""

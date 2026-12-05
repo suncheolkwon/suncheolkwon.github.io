@@ -7,6 +7,8 @@ excerpt: ""
 date: 2020-06-08
 venue: "International Journal of Precision Engineering and Manufacturing"
 doi: "10.1007/s12541-020-00364-2"
+paperurl: "https://link.springer.com/article/10.1007/s12541-020-00364-2"
+paperurl_label: "Publisher"
 citation: "Youngjin Na, Hyunjong Lee, and Suncheol Kwon"
 volume: "21"
 number: "9"

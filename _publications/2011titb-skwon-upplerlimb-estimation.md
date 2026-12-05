@@ -7,6 +7,8 @@ excerpt: ""
 date: 2011-04-01
 venue: "IEEE Transactions on Information Technology in Biomedicine"
 doi: "10.1109/TITB.2011.2151869"
+paperurl: "https://ieeexplore.ieee.org/document/5764833/"
+paperurl_label: "IEEE"
 citation: "Suncheol Kwon and Jung Kim"
 volume: "15"
 number: "4"
