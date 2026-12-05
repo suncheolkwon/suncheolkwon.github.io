@@ -1,0 +1,13 @@
+{% assign publication_doi = include.pub.doi | default: include.pub.DOI | default: "" | strip %}
+{% assign publication_url = include.pub.paperurl | default: "" | strip %}
+{% assign publication_label = include.pub.paperurl_label | default: "Publisher" %}
+{% if publication_doi == empty and publication_url contains 'https://doi.org/' %}
+  {% assign publication_doi = publication_url | remove_first: 'https://doi.org/' | strip %}
+{% endif %}
+{% if publication_doi != empty %}
+  {% assign publication_url = publication_doi | prepend: 'https://doi.org/' %}
+  {% assign publication_label = 'DOI' %}
+{% endif %}
+{% if publication_url != empty %}
+  <a class="publication-resource-link" href="{{ publication_url | escape }}" style="display: inline-block; padding: 2px 10px; border: 1px solid #555; border-radius: 3px; font-size: 0.75em; font-weight: 600; margin-right: 6px; text-decoration: none;">{{ publication_label | escape }}</a>
+{% endif %}
