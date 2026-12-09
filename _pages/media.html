@@ -5,7 +5,7 @@ permalink: /media/
 author_profile: true
 ---
 
-<p>Selected news and documentary coverage of rehabilitation robotics, wearable robots, and human motion research.</p>
+<p>Selected news, documentaries, and research videos about rehabilitation robotics, wearable robots, and human motion research.</p>
 
 <nav class="media-nav" aria-label="Media sections">
   <a href="#video-coverage">Video coverage</a>
@@ -27,7 +27,7 @@ author_profile: true
       </div>
       {% endif %}
       <div class="media-card__body">
-        <p class="media-card__meta"><span lang="ko">{{ item.outlet | escape }}</span> · <time datetime="{{ item.date }}">{{ item.date | date: "%Y.%m.%d" }}</time></p>
+        <p class="media-card__meta"><span lang="ko">{{ item.outlet | escape }}</span>{% if item.date %} · <time datetime="{{ item.date }}">{{ item.date | date: "%Y.%m.%d" }}</time>{% endif %}</p>
         <h3 class="media-card__title" lang="ko">{{ item.title | escape }}</h3>
         {% if item.timestamp_note %}<p class="media-card__timestamp" lang="ko">{{ item.timestamp_note | escape }}</p>{% endif %}
         {% if item.description %}<p class="media-card__description" lang="ko">{{ item.description | escape }}</p>{% endif %}

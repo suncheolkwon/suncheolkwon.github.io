@@ -34,3 +34,9 @@ Public oEmbed metadata returned title, channel, and iframe HTML for all five sup
 
 Use `https://www.youtube-nocookie.com/embed/ID`, a descriptive `title`, responsive 16:9 ratio, `loading="lazy"`, and `referrerpolicy="strict-origin-when-cross-origin"`. Keep a visible direct watch link for playback restrictions. No autoplay needed.
 
+## KITECH video added on 2026-12-09
+
+The owner requested [YouTube video `mKzOmVwSqM8`](https://www.youtube.com/watch?v=mKzOmVwSqM8) on both websites. YouTube oEmbed metadata retrieved through Noembed identifies the title as **비싸게 산 로봇이 ‘금쪽이’? 로봇은 어떻게 사람처럼 움직일까? 🤖** and the uploader as **KITECH**, linking to `https://www.youtube.com/@KITECHYOUTUBE`. The privacy-enhanced YouTube player independently displayed the same title and channel and reported `isPlayable: true` with no error when supplied with the site referrer.
+
+The ID was not present in the existing media records. It is included once, after the featured SBS card, as the specifically requested institutional research video. The description does not claim a particular person's appearance or additional research results. The upload date was not established by the available metadata and is omitted; the Media template displays dates only when recorded. The addition date above is an editorial date, not a claimed upload date. Playback availability was checked, not uninterrupted end-to-end playback.
+
